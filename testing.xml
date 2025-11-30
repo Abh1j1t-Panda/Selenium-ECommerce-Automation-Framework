@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Resume Project Suite">
+    
+    <listeners>
+        <listener class-name="com.automation.utils.TestListener"/>
+    </listeners>
+
+    <test name="E-Commerce Tests">
+        <classes>
+            <class name="com.automation.tests.RegisterTest"/>
+        </classes>
+    </test>
+</suite>
